@@ -3,12 +3,12 @@
 // ==========================
 //  DATABASE CONFIG
 // ==========================
-define('DBhost', getenv('DB_HOST') ?: 'mysql.railway.internal');
-define('DBname', getenv('DB_NAME') ?: 'db6link');
-define('DBuser', getenv('DB_USER') ?: 'db6link_user');
-define('DBpassword', getenv('DB_PASS') ?: 'Kosai271990@#$%');
+define('DBhost', getenv('DB_HOST'));
+define('DBname', getenv('DB_NAME'));
+define('DBuser', getenv('DB_USER'));
+define('DBpassword', getenv('DB_PASS'));
 define('DBprefix', '');
-define('DBport', getenv('DB_PORT') ?: 3306);
+define('DBport', getenv('DB_PORT'));
 
 // ==========================
 //  BASE PATH
