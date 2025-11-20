@@ -1,23 +1,10 @@
-FROM php:8.2-apache
+[build]
+builder = "NIXPACKS"
+buildCommand = """
+apt-get update && apt-get install -y libpng-dev libjpeg-dev libfreetype6-dev
+docker-php-ext-configure gd --with-freetype --with-jpeg
+docker-php-ext-install gd
+"""
 
-# Enable Apache rewrite for clean URLs
-RUN a2enmod rewrite
-
-# Install required PHP extensions (GD)
-RUN apt-get update && apt-get install -y \
-        libpng-dev libjpeg-dev libfreetype6-dev \
-    && docker-php-ext-configure gd --with-freetype --with-jpeg \
-    && docker-php-ext-install gd
-
-# Working directory
-WORKDIR /var/www/html
-
-# Copy all files from project
-COPY . /var/www/html/
-
-# Permissions
-RUN chown -R www-data:www-data /var/www/html \
-    && chmod -R 775 /var/www/html/storage
-
-# Expose port
-EXPOSE 80
+[deploy]
+startCommand = "php -S 0.0.0.0:8080 -t public"
