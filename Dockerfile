@@ -21,6 +21,13 @@ WORKDIR /var/www/html
 # Copy all project files
 COPY . .
 
+# ============================
+# FIX 1: PERMISSIONS FOR STORAGE
+# ============================
+RUN mkdir -p /var/www/html/storage \
+    && mkdir -p /var/www/html/storage/logs \
+    && chmod -R 777 /var/www/html/storage
+
 # Install dependencies
 RUN composer install --no-dev --optimize-autoloader
 
