@@ -48,4 +48,4 @@ define('DEBUG', 0);
 // ===================================
 define('AuthToken', 'f7Y9pQv3rLm2Xs0aN4bT8eW6cR9uHp2K');
 define('EncryptionToken', 'kA7mN9cB3tV5pY8qR0sF4dG1lJ6hU3oP');
-define('PublicToken', 'Z8xS4vQ2tB9lH6mW3rN7kF1gE5cR2uT9'):
+define('PublicToken', 'Z8xS4vQ2tB9lH6mW3rN7kF1gE5cR2uT9');
