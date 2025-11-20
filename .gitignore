@@ -16,3 +16,12 @@ config.php
 /.vscode
 /public/content/*[.png,.jpg,.jpeg,.svg]
 workspace.code-workspace
+
+.git
+.gitignore
+node_modules
+storage/logs/*
+storage/cache/*
+vendor/*
+6link.sql
+storage/app/GeoLite2-City.mmdb
