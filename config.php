@@ -3,10 +3,10 @@
 // ==========================
 //  DATABASE CONFIG
 // ==========================
-define('DBhost', getenv('DB_HOST'));
-define('DBname', getenv('DB_NAME'));
-define('DBuser', getenv('DB_USER'));
-define('DBpassword', getenv('DB_PASS'));
+define('DBhost', getenv('localhost'));
+define('DBname', getenv('db6link'));
+define('DBuser', getenv('db6link_user'));
+define('DBpassword', getenv('Kosai271990@#$%'));
 define('DBprefix', '');
 define('DBport', getenv('DB_PORT'));
 
